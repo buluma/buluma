@@ -14,11 +14,11 @@ Welcome to my little world.
 
 #### 👷 Check out what I'm currently working on
 
+- [buluma/task_manager](https://github.com/buluma/task_manager) - A calm, structured project management workspace. Vite &#43; plain ES modules. (today)
 - [buluma/diffchecker-rs](https://github.com/buluma/diffchecker-rs) - A local text and code comparison tool. (1 day ago)
 - [buluma/sotto](https://github.com/buluma/sotto) - There are many voice transcription/dictation apps, but this one is mine. (1 day ago)
 - [buluma/ansible-role-vector](https://github.com/buluma/ansible-role-vector) - Install and configure Vector for debian systems. (2 days ago)
-- [buluma/ansible-role-ara_api](https://github.com/buluma/ansible-role-ara_api) - Install and configure ARA api on your system. (4 days ago)
-- [buluma/ansible-role-metricbeat](https://github.com/buluma/ansible-role-metricbeat) - Install and configure Metricbeat, manage Metricbeat modules. (4 days ago)
+- [buluma/ansible-role-collectd](https://github.com/buluma/ansible-role-collectd) - Install and configure collectd on your system. (4 days ago)
 
 #### 👨‍💻 Repositories I created recently
 
@@ -26,15 +26,20 @@ Welcome to my little world.
 - [buluma/daemonscope](https://github.com/buluma/daemonscope)
 - [buluma/portmon](https://github.com/buluma/portmon) - Port Monitor for macOS
 - [buluma/diffchecker-rs](https://github.com/buluma/diffchecker-rs) - A local text and code comparison tool.
-- [buluma/liquid-glass](https://github.com/buluma/liquid-glass)
+- [buluma/task_manager](https://github.com/buluma/task_manager) - A calm, structured project management workspace. Vite &#43; plain ES modules.
 
 #### 🔨 My recent Pull Requests
 
-- [test(ai): wait for AiButton clicks to finish before each test ends](https://github.com/buluma/converge/pull/34) on [buluma/converge](https://github.com/buluma/converge) (today)
-- [chore(dependabot): hold typescript at 5.x until typescript-eslint supports 7](https://github.com/buluma/converge/pull/28) on [buluma/converge](https://github.com/buluma/converge) (today)
-- [fix(docker): make Docker images Postgres-only](https://github.com/buluma/converge/pull/22) on [buluma/converge](https://github.com/buluma/converge) (today)
-- [Fork release v0.26.0 and update check against the fork&#39;s own releases](https://github.com/buluma/OpenWA/pull/25) on [buluma/OpenWA](https://github.com/buluma/OpenWA) (1 day ago)
-- [Backport upstream v0.32.0: WAL, indexes, SSRF hardening, Baileys media/send fixes](https://github.com/buluma/OpenWA/pull/24) on [buluma/OpenWA](https://github.com/buluma/OpenWA) (1 day ago)
+- [feat: show and reopen tasks moved to closed.json](https://github.com/buluma/task_manager/pull/155) on [buluma/task_manager](https://github.com/buluma/task_manager) (today)
+- [feat: keep counting tasks moved to closed.json](https://github.com/buluma/task_manager/pull/154) on [buluma/task_manager](https://github.com/buluma/task_manager) (today)
+- [feat: move long-closed tasks out of the synced state into closed.json](https://github.com/buluma/task_manager/pull/153) on [buluma/task_manager](https://github.com/buluma/task_manager) (today)
+- [feat: record when a task closed in closedAt](https://github.com/buluma/task_manager/pull/152) on [buluma/task_manager](https://github.com/buluma/task_manager) (today)
+- [Let Vite bundle its config in the runner sandbox (GR8R-130)](https://github.com/buluma/task_manager/pull/151) on [buluma/task_manager](https://github.com/buluma/task_manager) (today)
+- [docs: ask agents to keep task comments short](https://github.com/buluma/task_manager/pull/150) on [buluma/task_manager](https://github.com/buluma/task_manager) (today)
+- [feat: drop activity after 90 days and read Inbox items after 30](https://github.com/buluma/task_manager/pull/149) on [buluma/task_manager](https://github.com/buluma/task_manager) (today)
+- [test: remove the temp directories env.test.js creates](https://github.com/buluma/task_manager/pull/148) on [buluma/task_manager](https://github.com/buluma/task_manager) (today)
+- [GR8R-128 Agent runner: show run status and last activity](https://github.com/buluma/task_manager/pull/147) on [buluma/task_manager](https://github.com/buluma/task_manager) (today)
+- [fix: keep the browser&#39;s workspace copy in IndexedDB instead of localStorage](https://github.com/buluma/task_manager/pull/146) on [buluma/task_manager](https://github.com/buluma/task_manager) (today)
 
 #### 🔭 Latest releases I've contributed to
 
