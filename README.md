@@ -18,7 +18,7 @@ Welcome to my little world.
 - [buluma/diffchecker-rs](https://github.com/buluma/diffchecker-rs) - A local text and code comparison tool. (2 days ago)
 - [buluma/sotto](https://github.com/buluma/sotto) - There are many voice transcription/dictation apps, but this one is mine. (2 days ago)
 - [buluma/ansible-role-vector](https://github.com/buluma/ansible-role-vector) - Install and configure Vector for debian systems. (3 days ago)
-- [buluma/ansible-role-ad_auth](https://github.com/buluma/ansible-role-ad_auth) - Bind system to Active Directory. (5 days ago)
+- [buluma/ansible-role-bind](https://github.com/buluma/ansible-role-bind) - Install BIND on your system. (5 days ago)
 
 #### 👨‍💻 Repositories I created recently
 
@@ -30,22 +30,22 @@ Welcome to my little world.
 
 #### 🔨 My recent Pull Requests
 
-- [Validate task writes before restoring moved work (GR8R-145)](https://github.com/buluma/task_manager/pull/178) on [buluma/task_manager](https://github.com/buluma/task_manager) (today)
-- [Remove moved closed work when purging a project (GR8R-143)](https://github.com/buluma/task_manager/pull/177) on [buluma/task_manager](https://github.com/buluma/task_manager) (today)
-- [Preserve runner context across stages (GR8R-180)](https://github.com/buluma/task_manager/pull/176) on [buluma/task_manager](https://github.com/buluma/task_manager) (today)
-- [Fix the Undo sync storage fixture](https://github.com/buluma/task_manager/pull/175) on [buluma/task_manager](https://github.com/buluma/task_manager) (today)
-- [GR8R-151 Give Codex the task description alongside the runner brief](https://github.com/buluma/task_manager/pull/174) on [buluma/task_manager](https://github.com/buluma/task_manager) (today)
-- [GR8R-156 Limit board column bulk actions to visible cards](https://github.com/buluma/task_manager/pull/173) on [buluma/task_manager](https://github.com/buluma/task_manager) (today)
-- [GR8R-155 Apply list bulk actions to the displayed selection](https://github.com/buluma/task_manager/pull/172) on [buluma/task_manager](https://github.com/buluma/task_manager) (today)
-- [GR8R-154 Reconcile task assignees after concurrent member deletion](https://github.com/buluma/task_manager/pull/171) on [buluma/task_manager](https://github.com/buluma/task_manager) (today)
-- [GR8R-153 Preserve pending edits from multiple offline tabs](https://github.com/buluma/task_manager/pull/170) on [buluma/task_manager](https://github.com/buluma/task_manager) (today)
-- [GR8R-177 Open runner PRs ready for review with a self-contained description](https://github.com/buluma/task_manager/pull/169) on [buluma/task_manager](https://github.com/buluma/task_manager) (today)
+- [Raise the runner&#39;s inference request limit to 160 and report hitting it](https://github.com/buluma/task_manager/pull/214) on [buluma/task_manager](https://github.com/buluma/task_manager) (today)
+- [Record the model-routing decision from the shadow pilot](https://github.com/buluma/task_manager/pull/213) on [buluma/task_manager](https://github.com/buluma/task_manager) (today)
+- [GR8R-182 Add a workspace-wide runner Pause / Resume](https://github.com/buluma/task_manager/pull/212) on [buluma/task_manager](https://github.com/buluma/task_manager) (today)
+- [GR8R-185 Keep Claude&#39;s full escalation reason instead of cutting it at 500 characters](https://github.com/buluma/task_manager/pull/211) on [buluma/task_manager](https://github.com/buluma/task_manager) (today)
+- [GR8R-178 Pause the runner timer without unlinking it](https://github.com/buluma/task_manager/pull/210) on [buluma/task_manager](https://github.com/buluma/task_manager) (today)
+- [GR8R-174 Update deduplicated notices when their text changes](https://github.com/buluma/task_manager/pull/209) on [buluma/task_manager](https://github.com/buluma/task_manager) (today)
+- [GR8R-158 Pin the runner toolchain and the publish base and test per run](https://github.com/buluma/task_manager/pull/208) on [buluma/task_manager](https://github.com/buluma/task_manager) (today)
+- [GR8R-181 Give the runner plain-text task descriptions instead of stored HTML](https://github.com/buluma/task_manager/pull/207) on [buluma/task_manager](https://github.com/buluma/task_manager) (today)
+- [GR8R-173 Support keyboard activation of description formatting](https://github.com/buluma/task_manager/pull/206) on [buluma/task_manager](https://github.com/buluma/task_manager) (today)
+- [Check GitHub PRs every 5 minutes instead of 10](https://github.com/buluma/task_manager/pull/205) on [buluma/task_manager](https://github.com/buluma/task_manager) (today)
 
 #### 🔭 Latest releases I've contributed to
 
+- [rmyndharis/OpenWA](https://github.com/rmyndharis/OpenWA) ([v0.33.0](https://github.com/rmyndharis/OpenWA/releases/tag/v0.33.0), today) - Free, Open Source, Self-Hosted WhatsApp API Gateway
 - [buluma/sotto](https://github.com/buluma/sotto) ([v0.2.3-nightly.20261127.7cb349a08f84](https://github.com/buluma/sotto/releases/tag/v0.2.3-nightly.20261127.7cb349a08f84), 2 days ago) - There are many voice transcription/dictation apps, but this one is mine.
 - [buluma/diffchecker-rs](https://github.com/buluma/diffchecker-rs) ([v1.0.9](https://github.com/buluma/diffchecker-rs/releases/tag/v1.0.9), 2 days ago) - A local text and code comparison tool.
-- [rmyndharis/OpenWA](https://github.com/rmyndharis/OpenWA) ([v0.32.1](https://github.com/rmyndharis/OpenWA/releases/tag/v0.32.1), 5 days ago) - Free, Open Source, Self-Hosted WhatsApp API Gateway
 - [buluma/ansible-role-postgres](https://github.com/buluma/ansible-role-postgres) ([26.11.1](https://github.com/buluma/ansible-role-postgres/releases/tag/26.11.1), 1 week ago) - Install and configure postgres on your system.
 - [buluma/ansible-collection-roles](https://github.com/buluma/ansible-collection-roles) ([5.1.1](https://github.com/buluma/ansible-collection-roles/releases/tag/5.1.1), 1 week ago) - My collection of roles commonly used
 - [buluma/ansible-role-zabbix_web](https://github.com/buluma/ansible-role-zabbix_web) ([26.11.0](https://github.com/buluma/ansible-role-zabbix_web/releases/tag/26.11.0), 1 week ago) - Install and configure zabbix_web on your system.
