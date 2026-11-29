@@ -14,7 +14,7 @@ Welcome to my little world.
 
 #### 👷 Check out what I'm currently working on
 
-- [buluma/task_manager](https://github.com/buluma/task_manager) - A calm, structured project management workspace. Vite &#43; plain ES modules. (1 day ago)
+- [buluma/task_manager](https://github.com/buluma/task_manager) - A calm, structured project management workspace. Vite &#43; plain ES modules. (today)
 - [buluma/diffchecker-rs](https://github.com/buluma/diffchecker-rs) - A local text and code comparison tool. (2 days ago)
 - [buluma/sotto](https://github.com/buluma/sotto) - There are many voice transcription/dictation apps, but this one is mine. (2 days ago)
 - [buluma/ansible-role-vector](https://github.com/buluma/ansible-role-vector) - Install and configure Vector for debian systems. (3 days ago)
@@ -30,16 +30,16 @@ Welcome to my little world.
 
 #### 🔨 My recent Pull Requests
 
-- [feat: show and reopen tasks moved to closed.json](https://github.com/buluma/task_manager/pull/155) on [buluma/task_manager](https://github.com/buluma/task_manager) (1 day ago)
-- [feat: keep counting tasks moved to closed.json](https://github.com/buluma/task_manager/pull/154) on [buluma/task_manager](https://github.com/buluma/task_manager) (1 day ago)
-- [feat: move long-closed tasks out of the synced state into closed.json](https://github.com/buluma/task_manager/pull/153) on [buluma/task_manager](https://github.com/buluma/task_manager) (1 day ago)
-- [feat: record when a task closed in closedAt](https://github.com/buluma/task_manager/pull/152) on [buluma/task_manager](https://github.com/buluma/task_manager) (1 day ago)
-- [Let Vite bundle its config in the runner sandbox (GR8R-130)](https://github.com/buluma/task_manager/pull/151) on [buluma/task_manager](https://github.com/buluma/task_manager) (1 day ago)
-- [docs: ask agents to keep task comments short](https://github.com/buluma/task_manager/pull/150) on [buluma/task_manager](https://github.com/buluma/task_manager) (1 day ago)
-- [feat: drop activity after 90 days and read Inbox items after 30](https://github.com/buluma/task_manager/pull/149) on [buluma/task_manager](https://github.com/buluma/task_manager) (1 day ago)
-- [test: remove the temp directories env.test.js creates](https://github.com/buluma/task_manager/pull/148) on [buluma/task_manager](https://github.com/buluma/task_manager) (1 day ago)
-- [GR8R-128 Agent runner: show run status and last activity](https://github.com/buluma/task_manager/pull/147) on [buluma/task_manager](https://github.com/buluma/task_manager) (1 day ago)
-- [fix: keep the browser&#39;s workspace copy in IndexedDB instead of localStorage](https://github.com/buluma/task_manager/pull/146) on [buluma/task_manager](https://github.com/buluma/task_manager) (1 day ago)
+- [Validate task writes before restoring moved work (GR8R-145)](https://github.com/buluma/task_manager/pull/178) on [buluma/task_manager](https://github.com/buluma/task_manager) (today)
+- [Remove moved closed work when purging a project (GR8R-143)](https://github.com/buluma/task_manager/pull/177) on [buluma/task_manager](https://github.com/buluma/task_manager) (today)
+- [Preserve runner context across stages (GR8R-180)](https://github.com/buluma/task_manager/pull/176) on [buluma/task_manager](https://github.com/buluma/task_manager) (today)
+- [Fix the Undo sync storage fixture](https://github.com/buluma/task_manager/pull/175) on [buluma/task_manager](https://github.com/buluma/task_manager) (today)
+- [GR8R-151 Give Codex the task description alongside the runner brief](https://github.com/buluma/task_manager/pull/174) on [buluma/task_manager](https://github.com/buluma/task_manager) (today)
+- [GR8R-156 Limit board column bulk actions to visible cards](https://github.com/buluma/task_manager/pull/173) on [buluma/task_manager](https://github.com/buluma/task_manager) (today)
+- [GR8R-155 Apply list bulk actions to the displayed selection](https://github.com/buluma/task_manager/pull/172) on [buluma/task_manager](https://github.com/buluma/task_manager) (today)
+- [GR8R-154 Reconcile task assignees after concurrent member deletion](https://github.com/buluma/task_manager/pull/171) on [buluma/task_manager](https://github.com/buluma/task_manager) (today)
+- [GR8R-153 Preserve pending edits from multiple offline tabs](https://github.com/buluma/task_manager/pull/170) on [buluma/task_manager](https://github.com/buluma/task_manager) (today)
+- [GR8R-177 Open runner PRs ready for review with a self-contained description](https://github.com/buluma/task_manager/pull/169) on [buluma/task_manager](https://github.com/buluma/task_manager) (today)
 
 #### 🔭 Latest releases I've contributed to
 
