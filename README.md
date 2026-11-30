@@ -14,11 +14,11 @@ Welcome to my little world.
 
 #### 👷 Check out what I'm currently working on
 
-- [buluma/task_manager](https://github.com/buluma/task_manager) - A calm, structured project management workspace. Vite &#43; plain ES modules. (today)
 - [buluma/diffchecker-rs](https://github.com/buluma/diffchecker-rs) - A local text and code comparison tool. (3 days ago)
 - [buluma/sotto](https://github.com/buluma/sotto) - There are many voice transcription/dictation apps, but this one is mine. (3 days ago)
 - [buluma/ansible-role-vector](https://github.com/buluma/ansible-role-vector) - Install and configure Vector for debian systems. (4 days ago)
-- [buluma/ansible-role-bind](https://github.com/buluma/ansible-role-bind) - Install BIND on your system. (6 days ago)
+- [buluma/ansible-role-squid](https://github.com/buluma/ansible-role-squid) - Install and configure squid on your system. (6 days ago)
+- [buluma/ansible-role-epel](https://github.com/buluma/ansible-role-epel) - Install epel on your system. (6 days ago)
 
 #### 👨‍💻 Repositories I created recently
 
@@ -26,20 +26,16 @@ Welcome to my little world.
 - [buluma/daemonscope](https://github.com/buluma/daemonscope)
 - [buluma/portmon](https://github.com/buluma/portmon) - Port Monitor for macOS
 - [buluma/diffchecker-rs](https://github.com/buluma/diffchecker-rs) - A local text and code comparison tool.
-- [buluma/task_manager](https://github.com/buluma/task_manager) - A calm, structured project management workspace. Vite &#43; plain ES modules.
+- [buluma/liquid-glass](https://github.com/buluma/liquid-glass)
 
 #### 🔨 My recent Pull Requests
 
-- [Install patched dependencies offline from the read-only runner cache (GR8R-193)](https://github.com/buluma/task_manager/pull/225) on [buluma/task_manager](https://github.com/buluma/task_manager) (today)
-- [Show runner PR prose as escaped text that wraps to the page](https://github.com/buluma/task_manager/pull/224) on [buluma/task_manager](https://github.com/buluma/task_manager) (today)
-- [GR8R-192 Cap the Retry-After delay for workspace saves](https://github.com/buluma/task_manager/pull/223) on [buluma/task_manager](https://github.com/buluma/task_manager) (today)
-- [GR8R-191 Preserve structure in plain-text runner task descriptions](https://github.com/buluma/task_manager/pull/222) on [buluma/task_manager](https://github.com/buluma/task_manager) (1 day ago)
-- [GR8R-189 Show current runner status after a manual publishing handoff](https://github.com/buluma/task_manager/pull/221) on [buluma/task_manager](https://github.com/buluma/task_manager) (1 day ago)
-- [GR8R-188 Make undurable workspace edits visible when browser storage fills](https://github.com/buluma/task_manager/pull/220) on [buluma/task_manager](https://github.com/buluma/task_manager) (1 day ago)
-- [Wrap runner PR evidence and fold Codex&#39;s commands and the models](https://github.com/buluma/task_manager/pull/219) on [buluma/task_manager](https://github.com/buluma/task_manager) (1 day ago)
-- [GR8R-187 Retry workspace saves after HTTP 408 or 429](https://github.com/buluma/task_manager/pull/218) on [buluma/task_manager](https://github.com/buluma/task_manager) (1 day ago)
-- [GR8R-186 Keep board column actions from changing hidden completed cards](https://github.com/buluma/task_manager/pull/217) on [buluma/task_manager](https://github.com/buluma/task_manager) (1 day ago)
-- [Retry and keep unusable Claude replies, and name the runner host in review](https://github.com/buluma/task_manager/pull/216) on [buluma/task_manager](https://github.com/buluma/task_manager) (1 day ago)
+- [CON-67 Restrict Web Push delivery to approved service endpoints](https://github.com/buluma/converge/pull/49) on [buluma/converge](https://github.com/buluma/converge) (today)
+- [CON-66 Enforce the read-only Viewer role on issue and time mutations](https://github.com/buluma/converge/pull/48) on [buluma/converge](https://github.com/buluma/converge) (today)
+- [CON-61 Render issue print exports as text](https://github.com/buluma/converge/pull/47) on [buluma/converge](https://github.com/buluma/converge) (today)
+- [CON-74 Bucket report time entries by their calendar date](https://github.com/buluma/converge/pull/46) on [buluma/converge](https://github.com/buluma/converge) (today)
+- [CON-70 Make dashboard and report CSV exports safe to open in spreadsheets](https://github.com/buluma/converge/pull/45) on [buluma/converge](https://github.com/buluma/converge) (today)
+- [CON-73 Stop retrying deleted or inaccessible issues in the sync retry list](https://github.com/buluma/converge/pull/44) on [buluma/converge](https://github.com/buluma/converge) (today)
 
 #### 🔭 Latest releases I've contributed to
 
