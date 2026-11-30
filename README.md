@@ -15,10 +15,10 @@ Welcome to my little world.
 #### 👷 Check out what I'm currently working on
 
 - [buluma/task_manager](https://github.com/buluma/task_manager) - A calm, structured project management workspace. Vite &#43; plain ES modules. (today)
-- [buluma/diffchecker-rs](https://github.com/buluma/diffchecker-rs) - A local text and code comparison tool. (2 days ago)
-- [buluma/sotto](https://github.com/buluma/sotto) - There are many voice transcription/dictation apps, but this one is mine. (2 days ago)
-- [buluma/ansible-role-vector](https://github.com/buluma/ansible-role-vector) - Install and configure Vector for debian systems. (3 days ago)
-- [buluma/ansible-role-bind](https://github.com/buluma/ansible-role-bind) - Install BIND on your system. (5 days ago)
+- [buluma/diffchecker-rs](https://github.com/buluma/diffchecker-rs) - A local text and code comparison tool. (3 days ago)
+- [buluma/sotto](https://github.com/buluma/sotto) - There are many voice transcription/dictation apps, but this one is mine. (3 days ago)
+- [buluma/ansible-role-vector](https://github.com/buluma/ansible-role-vector) - Install and configure Vector for debian systems. (4 days ago)
+- [buluma/ansible-role-bind](https://github.com/buluma/ansible-role-bind) - Install BIND on your system. (6 days ago)
 
 #### 👨‍💻 Repositories I created recently
 
@@ -30,22 +30,22 @@ Welcome to my little world.
 
 #### 🔨 My recent Pull Requests
 
-- [Raise the runner&#39;s inference request limit to 160 and report hitting it](https://github.com/buluma/task_manager/pull/214) on [buluma/task_manager](https://github.com/buluma/task_manager) (today)
-- [Record the model-routing decision from the shadow pilot](https://github.com/buluma/task_manager/pull/213) on [buluma/task_manager](https://github.com/buluma/task_manager) (today)
-- [GR8R-182 Add a workspace-wide runner Pause / Resume](https://github.com/buluma/task_manager/pull/212) on [buluma/task_manager](https://github.com/buluma/task_manager) (today)
-- [GR8R-185 Keep Claude&#39;s full escalation reason instead of cutting it at 500 characters](https://github.com/buluma/task_manager/pull/211) on [buluma/task_manager](https://github.com/buluma/task_manager) (today)
-- [GR8R-178 Pause the runner timer without unlinking it](https://github.com/buluma/task_manager/pull/210) on [buluma/task_manager](https://github.com/buluma/task_manager) (today)
-- [GR8R-174 Update deduplicated notices when their text changes](https://github.com/buluma/task_manager/pull/209) on [buluma/task_manager](https://github.com/buluma/task_manager) (today)
-- [GR8R-158 Pin the runner toolchain and the publish base and test per run](https://github.com/buluma/task_manager/pull/208) on [buluma/task_manager](https://github.com/buluma/task_manager) (today)
-- [GR8R-181 Give the runner plain-text task descriptions instead of stored HTML](https://github.com/buluma/task_manager/pull/207) on [buluma/task_manager](https://github.com/buluma/task_manager) (today)
-- [GR8R-173 Support keyboard activation of description formatting](https://github.com/buluma/task_manager/pull/206) on [buluma/task_manager](https://github.com/buluma/task_manager) (today)
-- [Check GitHub PRs every 5 minutes instead of 10](https://github.com/buluma/task_manager/pull/205) on [buluma/task_manager](https://github.com/buluma/task_manager) (today)
+- [Install patched dependencies offline from the read-only runner cache (GR8R-193)](https://github.com/buluma/task_manager/pull/225) on [buluma/task_manager](https://github.com/buluma/task_manager) (today)
+- [Show runner PR prose as escaped text that wraps to the page](https://github.com/buluma/task_manager/pull/224) on [buluma/task_manager](https://github.com/buluma/task_manager) (today)
+- [GR8R-192 Cap the Retry-After delay for workspace saves](https://github.com/buluma/task_manager/pull/223) on [buluma/task_manager](https://github.com/buluma/task_manager) (today)
+- [GR8R-191 Preserve structure in plain-text runner task descriptions](https://github.com/buluma/task_manager/pull/222) on [buluma/task_manager](https://github.com/buluma/task_manager) (1 day ago)
+- [GR8R-189 Show current runner status after a manual publishing handoff](https://github.com/buluma/task_manager/pull/221) on [buluma/task_manager](https://github.com/buluma/task_manager) (1 day ago)
+- [GR8R-188 Make undurable workspace edits visible when browser storage fills](https://github.com/buluma/task_manager/pull/220) on [buluma/task_manager](https://github.com/buluma/task_manager) (1 day ago)
+- [Wrap runner PR evidence and fold Codex&#39;s commands and the models](https://github.com/buluma/task_manager/pull/219) on [buluma/task_manager](https://github.com/buluma/task_manager) (1 day ago)
+- [GR8R-187 Retry workspace saves after HTTP 408 or 429](https://github.com/buluma/task_manager/pull/218) on [buluma/task_manager](https://github.com/buluma/task_manager) (1 day ago)
+- [GR8R-186 Keep board column actions from changing hidden completed cards](https://github.com/buluma/task_manager/pull/217) on [buluma/task_manager](https://github.com/buluma/task_manager) (1 day ago)
+- [Retry and keep unusable Claude replies, and name the runner host in review](https://github.com/buluma/task_manager/pull/216) on [buluma/task_manager](https://github.com/buluma/task_manager) (1 day ago)
 
 #### 🔭 Latest releases I've contributed to
 
-- [rmyndharis/OpenWA](https://github.com/rmyndharis/OpenWA) ([v0.33.0](https://github.com/rmyndharis/OpenWA/releases/tag/v0.33.0), today) - Free, Open Source, Self-Hosted WhatsApp API Gateway
-- [buluma/sotto](https://github.com/buluma/sotto) ([v0.2.3-nightly.20261127.7cb349a08f84](https://github.com/buluma/sotto/releases/tag/v0.2.3-nightly.20261127.7cb349a08f84), 2 days ago) - There are many voice transcription/dictation apps, but this one is mine.
-- [buluma/diffchecker-rs](https://github.com/buluma/diffchecker-rs) ([v1.0.9](https://github.com/buluma/diffchecker-rs/releases/tag/v1.0.9), 2 days ago) - A local text and code comparison tool.
+- [rmyndharis/OpenWA](https://github.com/rmyndharis/OpenWA) ([v0.33.0](https://github.com/rmyndharis/OpenWA/releases/tag/v0.33.0), 1 day ago) - Free, Open Source, Self-Hosted WhatsApp API Gateway
+- [buluma/sotto](https://github.com/buluma/sotto) ([v0.2.3-nightly.20261127.7cb349a08f84](https://github.com/buluma/sotto/releases/tag/v0.2.3-nightly.20261127.7cb349a08f84), 3 days ago) - There are many voice transcription/dictation apps, but this one is mine.
+- [buluma/diffchecker-rs](https://github.com/buluma/diffchecker-rs) ([v1.0.9](https://github.com/buluma/diffchecker-rs/releases/tag/v1.0.9), 3 days ago) - A local text and code comparison tool.
 - [buluma/ansible-role-postgres](https://github.com/buluma/ansible-role-postgres) ([26.11.1](https://github.com/buluma/ansible-role-postgres/releases/tag/26.11.1), 1 week ago) - Install and configure postgres on your system.
 - [buluma/ansible-collection-roles](https://github.com/buluma/ansible-collection-roles) ([5.1.1](https://github.com/buluma/ansible-collection-roles/releases/tag/5.1.1), 1 week ago) - My collection of roles commonly used
 - [buluma/ansible-role-zabbix_web](https://github.com/buluma/ansible-role-zabbix_web) ([26.11.0](https://github.com/buluma/ansible-role-zabbix_web/releases/tag/26.11.0), 1 week ago) - Install and configure zabbix_web on your system.
@@ -58,14 +58,14 @@ Welcome to my little world.
 
 - [taylorwilsdon/google_workspace_mcp](https://github.com/taylorwilsdon/google_workspace_mcp) - Control Gmail, Google Calendar, Docs, Sheets, Slides, Chat, Forms, Tasks, Search &amp; Drive with AI - Comprehensive Google Workspace MCP Server &amp; CLI Tool (1 week ago)
 - [router-for-me/CLIProxyAPI](https://github.com/router-for-me/CLIProxyAPI) - Wrap Antigravity, ChatGPT Codex, Claude Code, Grok Build, Muse Code, Devin as an OpenAI/Gemini/Claude/Codex compatible API service, allowing you to enjoy the free Gemini Series, GPT Series, Grok Series, Claude model through API (1 week ago)
-- [anthropics/claude-plugins-official](https://github.com/anthropics/claude-plugins-official) - Official, Anthropic-managed directory of high quality Claude Code Plugins. (1 week ago)
+- [anthropics/claude-plugins-official](https://github.com/anthropics/claude-plugins-official) - Official, Anthropic-managed directory of high quality Claude Code Plugins. (2 weeks ago)
 - [UsefulSoftwareCo/executor](https://github.com/UsefulSoftwareCo/executor) - The missing integration layer for AI agents. Let them call any OpenAPI / MCP / GraphQL / custom js functions in secure environment. (2 weeks ago)
 - [router-for-me/Cli-Proxy-API-Management-Center](https://github.com/router-for-me/Cli-Proxy-API-Management-Center) - This is a WebUI interface based on CLI-Proxy-API, designed to simplify configuration modifications and runtime status monitoring. (2 weeks ago)
 - [router-for-me/EasyCLIProxyAPI](https://github.com/router-for-me/EasyCLIProxyAPI) - A desktop GUI for CLIProxyAPI and a tool for automatically configuring popular AI agents. (2 weeks ago)
 - [crynta/terax-ai](https://github.com/crynta/terax-ai) - Lightweight (7MB) terminal-first AI-native development environment (2 weeks ago)
 - [buluma/SL2](https://github.com/buluma/SL2) - Streamline2 Projects (2 weeks ago)
 - [microsoft/TokenEconomizer](https://github.com/microsoft/TokenEconomizer) - Experience-Driven Black-Box Cost Control for Coding Agents (3 weeks ago)
-- [iannuttall/portman](https://github.com/iannuttall/portman) - Every port on your Mac, and what&#39;s actually using it. A macOS menu bar app that names your dev servers by project and framework. (3 weeks ago)
+- [iannuttall/portman](https://github.com/iannuttall/portman) - Every port on your Mac, and what&#39;s actually using it. A macOS menu bar app that names your dev servers by project and framework. (4 weeks ago)
 
 
 
