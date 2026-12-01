@@ -14,34 +14,29 @@ Welcome to my little world.
 
 #### 👷 Check out what I'm currently working on
 
-- [buluma/diffchecker-rs](https://github.com/buluma/diffchecker-rs) - A local text and code comparison tool. (3 days ago)
-- [buluma/sotto](https://github.com/buluma/sotto) - There are many voice transcription/dictation apps, but this one is mine. (3 days ago)
-- [buluma/ansible-role-vector](https://github.com/buluma/ansible-role-vector) - Install and configure Vector for debian systems. (4 days ago)
-- [buluma/ansible-role-squid](https://github.com/buluma/ansible-role-squid) - Install and configure squid on your system. (6 days ago)
-- [buluma/ansible-role-epel](https://github.com/buluma/ansible-role-epel) - Install epel on your system. (6 days ago)
+- [buluma/diffchecker-rs](https://github.com/buluma/diffchecker-rs) - A local text and code comparison tool. (4 days ago)
+- [buluma/sotto](https://github.com/buluma/sotto) - There are many voice transcription/dictation apps, but this one is mine. (4 days ago)
+- [buluma/ansible-role-vector](https://github.com/buluma/ansible-role-vector) - Install and configure Vector for debian systems. (5 days ago)
+- [buluma/ansible-role-ara_api](https://github.com/buluma/ansible-role-ara_api) - Install and configure ARA api on your system. (1 week ago)
+- [buluma/ansible-role-beats](https://github.com/buluma/ansible-role-beats) - Deploys and configure Elastic beats. (1 week ago)
 
 #### 👨‍💻 Repositories I created recently
 
-- [buluma/converge](https://github.com/buluma/converge) - Converge: unified ops dashboard connecting Redmine, Slack, AI and more
 - [buluma/daemonscope](https://github.com/buluma/daemonscope)
 - [buluma/portmon](https://github.com/buluma/portmon) - Port Monitor for macOS
 - [buluma/diffchecker-rs](https://github.com/buluma/diffchecker-rs) - A local text and code comparison tool.
 - [buluma/liquid-glass](https://github.com/buluma/liquid-glass)
+- [buluma/sotto](https://github.com/buluma/sotto) - There are many voice transcription/dictation apps, but this one is mine.
 
 #### 🔨 My recent Pull Requests
 
-- [CON-67 Restrict Web Push delivery to approved service endpoints](https://github.com/buluma/converge/pull/49) on [buluma/converge](https://github.com/buluma/converge) (today)
-- [CON-66 Enforce the read-only Viewer role on issue and time mutations](https://github.com/buluma/converge/pull/48) on [buluma/converge](https://github.com/buluma/converge) (today)
-- [CON-61 Render issue print exports as text](https://github.com/buluma/converge/pull/47) on [buluma/converge](https://github.com/buluma/converge) (today)
-- [CON-74 Bucket report time entries by their calendar date](https://github.com/buluma/converge/pull/46) on [buluma/converge](https://github.com/buluma/converge) (today)
-- [CON-70 Make dashboard and report CSV exports safe to open in spreadsheets](https://github.com/buluma/converge/pull/45) on [buluma/converge](https://github.com/buluma/converge) (today)
-- [CON-73 Stop retrying deleted or inaccessible issues in the sync retry list](https://github.com/buluma/converge/pull/44) on [buluma/converge](https://github.com/buluma/converge) (today)
+- [Backport upstream v0.33.0 Baileys, SQLite and audit fixes](https://github.com/buluma/OpenWA/pull/26) on [buluma/OpenWA](https://github.com/buluma/OpenWA) (today)
 
 #### 🔭 Latest releases I've contributed to
 
-- [rmyndharis/OpenWA](https://github.com/rmyndharis/OpenWA) ([v0.33.0](https://github.com/rmyndharis/OpenWA/releases/tag/v0.33.0), 1 day ago) - Free, Open Source, Self-Hosted WhatsApp API Gateway
-- [buluma/sotto](https://github.com/buluma/sotto) ([v0.2.3-nightly.20261127.7cb349a08f84](https://github.com/buluma/sotto/releases/tag/v0.2.3-nightly.20261127.7cb349a08f84), 3 days ago) - There are many voice transcription/dictation apps, but this one is mine.
-- [buluma/diffchecker-rs](https://github.com/buluma/diffchecker-rs) ([v1.0.9](https://github.com/buluma/diffchecker-rs/releases/tag/v1.0.9), 3 days ago) - A local text and code comparison tool.
+- [rmyndharis/OpenWA](https://github.com/rmyndharis/OpenWA) ([v0.33.0](https://github.com/rmyndharis/OpenWA/releases/tag/v0.33.0), 2 days ago) - Free, Open Source, Self-Hosted WhatsApp API Gateway
+- [buluma/sotto](https://github.com/buluma/sotto) ([v0.2.3-nightly.20261127.7cb349a08f84](https://github.com/buluma/sotto/releases/tag/v0.2.3-nightly.20261127.7cb349a08f84), 4 days ago) - There are many voice transcription/dictation apps, but this one is mine.
+- [buluma/diffchecker-rs](https://github.com/buluma/diffchecker-rs) ([v1.0.9](https://github.com/buluma/diffchecker-rs/releases/tag/v1.0.9), 4 days ago) - A local text and code comparison tool.
 - [buluma/ansible-role-postgres](https://github.com/buluma/ansible-role-postgres) ([26.11.1](https://github.com/buluma/ansible-role-postgres/releases/tag/26.11.1), 1 week ago) - Install and configure postgres on your system.
 - [buluma/ansible-collection-roles](https://github.com/buluma/ansible-collection-roles) ([5.1.1](https://github.com/buluma/ansible-collection-roles/releases/tag/5.1.1), 1 week ago) - My collection of roles commonly used
 - [buluma/ansible-role-zabbix_web](https://github.com/buluma/ansible-role-zabbix_web) ([26.11.0](https://github.com/buluma/ansible-role-zabbix_web/releases/tag/26.11.0), 1 week ago) - Install and configure zabbix_web on your system.
