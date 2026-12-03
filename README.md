@@ -14,38 +14,37 @@ Welcome to my little world.
 
 #### 👷 Check out what I'm currently working on
 
-- [buluma/co1_comparison_tool](https://github.com/buluma/co1_comparison_tool) - SL1 CO Comparison Tool, cross platform, macOS first (today)
-- [buluma/diffchecker-rs](https://github.com/buluma/diffchecker-rs) - A local text and code comparison tool. (5 days ago)
-- [buluma/sotto](https://github.com/buluma/sotto) - There are many voice transcription/dictation apps, but this one is mine. (5 days ago)
-- [buluma/ansible-role-vector](https://github.com/buluma/ansible-role-vector) - Install and configure Vector for debian systems. (6 days ago)
+- [buluma/diffchecker-rs](https://github.com/buluma/diffchecker-rs) - A local text and code comparison tool. (6 days ago)
+- [buluma/sotto](https://github.com/buluma/sotto) - There are many voice transcription/dictation apps, but this one is mine. (6 days ago)
+- [buluma/ansible-role-vector](https://github.com/buluma/ansible-role-vector) - Install and configure Vector for debian systems. (1 week ago)
 - [buluma/ansible-role-ara_api](https://github.com/buluma/ansible-role-ara_api) - Install and configure ARA api on your system. (1 week ago)
+- [buluma/ansible-role-ca](https://github.com/buluma/ansible-role-ca) - Install and configure a certificate authority on your system. (1 week ago)
 
 #### 👨‍💻 Repositories I created recently
 
+- [buluma/converge](https://github.com/buluma/converge) - Converge: unified ops dashboard connecting Redmine, Slack, AI and more
 - [buluma/daemonscope](https://github.com/buluma/daemonscope)
 - [buluma/portmon](https://github.com/buluma/portmon) - Port Monitor for macOS
 - [buluma/diffchecker-rs](https://github.com/buluma/diffchecker-rs) - A local text and code comparison tool.
 - [buluma/liquid-glass](https://github.com/buluma/liquid-glass)
-- [buluma/sotto](https://github.com/buluma/sotto) - There are many voice transcription/dictation apps, but this one is mine.
 
 #### 🔨 My recent Pull Requests
 
-- [feat: verify a completed migration against the review](https://github.com/buluma/co1_comparison_tool/pull/77) on [buluma/co1_comparison_tool](https://github.com/buluma/co1_comparison_tool) (today)
-- [feat: record how files and records were matched](https://github.com/buluma/co1_comparison_tool/pull/76) on [buluma/co1_comparison_tool](https://github.com/buluma/co1_comparison_tool) (today)
-- [feat: save and resume migration reviews](https://github.com/buluma/co1_comparison_tool/pull/75) on [buluma/co1_comparison_tool](https://github.com/buluma/co1_comparison_tool) (1 day ago)
+- [Replace the broken Dependabot auto-merge workflow](https://github.com/buluma/converge/pull/59) on [buluma/converge](https://github.com/buluma/converge) (1 day ago)
+- [Override cross-spawn to 7.1.x to clear the critical audit advisory](https://github.com/buluma/converge/pull/58) on [buluma/converge](https://github.com/buluma/converge) (1 day ago)
 
 #### 🔭 Latest releases I've contributed to
 
-- [rmyndharis/OpenWA](https://github.com/rmyndharis/OpenWA) ([v0.34.0](https://github.com/rmyndharis/OpenWA/releases/tag/v0.34.0), 1 day ago) - Free, Open Source, Self-Hosted WhatsApp API Gateway
-- [buluma/co1_comparison_tool](https://github.com/buluma/co1_comparison_tool) ([v0.4.3](https://github.com/buluma/co1_comparison_tool/releases/tag/v0.4.3), 1 day ago) - SL1 CO Comparison Tool, cross platform, macOS first
-- [buluma/sotto](https://github.com/buluma/sotto) ([v0.2.3-nightly.20261127.7cb349a08f84](https://github.com/buluma/sotto/releases/tag/v0.2.3-nightly.20261127.7cb349a08f84), 5 days ago) - There are many voice transcription/dictation apps, but this one is mine.
-- [buluma/diffchecker-rs](https://github.com/buluma/diffchecker-rs) ([v1.0.9](https://github.com/buluma/diffchecker-rs/releases/tag/v1.0.9), 5 days ago) - A local text and code comparison tool.
+- [rmyndharis/OpenWA](https://github.com/rmyndharis/OpenWA) ([v0.34.1](https://github.com/rmyndharis/OpenWA/releases/tag/v0.34.1), 1 day ago) - Free, Open Source, Self-Hosted WhatsApp API Gateway
+- [buluma/sotto](https://github.com/buluma/sotto) ([v0.2.3-nightly.20261127.7cb349a08f84](https://github.com/buluma/sotto/releases/tag/v0.2.3-nightly.20261127.7cb349a08f84), 6 days ago) - There are many voice transcription/dictation apps, but this one is mine.
+- [buluma/diffchecker-rs](https://github.com/buluma/diffchecker-rs) ([v1.0.9](https://github.com/buluma/diffchecker-rs/releases/tag/v1.0.9), 6 days ago) - A local text and code comparison tool.
 - [buluma/ansible-role-postgres](https://github.com/buluma/ansible-role-postgres) ([26.11.1](https://github.com/buluma/ansible-role-postgres/releases/tag/26.11.1), 1 week ago) - Install and configure postgres on your system.
 - [buluma/ansible-collection-roles](https://github.com/buluma/ansible-collection-roles) ([5.1.1](https://github.com/buluma/ansible-collection-roles/releases/tag/5.1.1), 1 week ago) - My collection of roles commonly used
 - [buluma/ansible-role-zabbix_web](https://github.com/buluma/ansible-role-zabbix_web) ([26.11.0](https://github.com/buluma/ansible-role-zabbix_web/releases/tag/26.11.0), 1 week ago) - Install and configure zabbix_web on your system.
 - [buluma/ansible-role-zabbix_server](https://github.com/buluma/ansible-role-zabbix_server) ([26.11.0](https://github.com/buluma/ansible-role-zabbix_server/releases/tag/26.11.0), 1 week ago) - Install and configure zabbix_server on your system.
 - [buluma/ansible-role-zabbix_repository](https://github.com/buluma/ansible-role-zabbix_repository) ([26.11.0](https://github.com/buluma/ansible-role-zabbix_repository/releases/tag/26.11.0), 1 week ago) - Install and configure zabbix_repository on your system.
 - [buluma/ansible-role-zabbix_proxy](https://github.com/buluma/ansible-role-zabbix_proxy) ([26.11.0](https://github.com/buluma/ansible-role-zabbix_proxy/releases/tag/26.11.0), 1 week ago) - Install and configure zabbix-proxy on your system.
+- [buluma/ansible-role-zabbix_agent](https://github.com/buluma/ansible-role-zabbix_agent) ([26.11.0](https://github.com/buluma/ansible-role-zabbix_agent/releases/tag/26.11.0), 1 week ago) - Install and configure zabbix_agent on your system.
 
 #### ⭐ Recent Stars
 
