@@ -14,11 +14,11 @@ Welcome to my little world.
 
 #### 👷 Check out what I'm currently working on
 
+- [buluma/ansible-role-bitbucket](https://github.com/buluma/ansible-role-bitbucket) - Ansible Role for Atlassian Bitbucket Installation. (today)
+- [buluma/ansible-role-nvim](https://github.com/buluma/ansible-role-nvim) - Nvim Install and Setup (today)
 - [buluma/ansible-role-postgresql_replication](https://github.com/buluma/ansible-role-postgresql_replication) - Ansible role to deploy PostgreSQL replication. (today)
 - [buluma/sotto](https://github.com/buluma/sotto) - There are many voice transcription/dictation apps, but this one is mine. (1 day ago)
 - [buluma/diffchecker-rs](https://github.com/buluma/diffchecker-rs) - A local text and code comparison tool. (1 week ago)
-- [buluma/ansible-role-vector](https://github.com/buluma/ansible-role-vector) - Install and configure Vector for debian systems. (1 week ago)
-- [buluma/ansible-role-ara_api](https://github.com/buluma/ansible-role-ara_api) - Install and configure ARA api on your system. (1 week ago)
 
 #### 👨‍💻 Repositories I created recently
 
@@ -30,12 +30,16 @@ Welcome to my little world.
 
 #### 🔨 My recent Pull Requests
 
-- [Update Ansible role list](https://github.com/buluma/buluma.github.io/pull/12) on [buluma/buluma.github.io](https://github.com/buluma/buluma.github.io) (today)
-- [ANS-96: Replace deprecated internal vars dictionary](https://github.com/buluma/ansible-role-debug/pull/41) on [buluma/ansible-role-debug](https://github.com/buluma/ansible-role-debug) (today)
-- [ANS-94: Pin the deb822 PostgreSQL dependency](https://github.com/buluma/ansible-role-postgresql_replication/pull/31) on [buluma/ansible-role-postgresql_replication](https://github.com/buluma/ansible-role-postgresql_replication) (today)
-- [ANS-94: Migrate test APT source to deb822](https://github.com/buluma/ansible-role-microsoft_repository_keys/pull/38) on [buluma/ansible-role-microsoft_repository_keys](https://github.com/buluma/ansible-role-microsoft_repository_keys) (today)
-- [ANS-94: Migrate test APT source to deb822](https://github.com/buluma/ansible-role-logstash/pull/49) on [buluma/ansible-role-logstash](https://github.com/buluma/ansible-role-logstash) (today)
-- [Refresh Grafana role and restore CI](https://github.com/buluma/ansible-role-grafana/pull/12) on [buluma/ansible-role-grafana](https://github.com/buluma/ansible-role-grafana) (1 day ago)
+- [ANS-97: Use PyMySQL for MySQL role automation](https://github.com/buluma/ansible-role-mysql/pull/54) on [buluma/ansible-role-mysql](https://github.com/buluma/ansible-role-mysql) (today)
+- [ANS-97: Use PyMySQL for Zabbix Server database setup](https://github.com/buluma/ansible-role-zabbix_server/pull/41) on [buluma/ansible-role-zabbix_server](https://github.com/buluma/ansible-role-zabbix_server) (today)
+- [ANS-97: Use PyMySQL for the Roundcube database import](https://github.com/buluma/ansible-role-roundcubemail/pull/30) on [buluma/ansible-role-roundcubemail](https://github.com/buluma/ansible-role-roundcubemail) (today)
+- [ANS-93: Read PostgreSQL replication test facts explicitly](https://github.com/buluma/ansible-role-postgresql_replication/pull/33) on [buluma/ansible-role-postgresql_replication](https://github.com/buluma/ansible-role-postgresql_replication) (today)
+- [ANS-93: Read Postfix service facts explicitly](https://github.com/buluma/ansible-role-postfix/pull/51) on [buluma/ansible-role-postfix](https://github.com/buluma/ansible-role-postfix) (today)
+- [ANS-93: Read Rclone custom facts explicitly](https://github.com/buluma/ansible-role-rclone/pull/49) on [buluma/ansible-role-rclone](https://github.com/buluma/ansible-role-rclone) (today)
+- [ANS-93: Read NFS service facts explicitly](https://github.com/buluma/ansible-role-nfs/pull/50) on [buluma/ansible-role-nfs](https://github.com/buluma/ansible-role-nfs) (today)
+- [ANS-93: Read Memcached service facts explicitly](https://github.com/buluma/ansible-role-memcached/pull/38) on [buluma/ansible-role-memcached](https://github.com/buluma/ansible-role-memcached) (today)
+- [ANS-93: Use explicit facts in the Grafana role](https://github.com/buluma/ansible-role-grafana/pull/15) on [buluma/ansible-role-grafana](https://github.com/buluma/ansible-role-grafana) (today)
+- [ANS-93: Use explicit facts for BIND platform selection](https://github.com/buluma/ansible-role-bind/pull/28) on [buluma/ansible-role-bind](https://github.com/buluma/ansible-role-bind) (today)
 
 #### 🔭 Latest releases I've contributed to
 
