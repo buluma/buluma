@@ -14,40 +14,45 @@ Welcome to my little world.
 
 #### 👷 Check out what I'm currently working on
 
-- [buluma/diffchecker-rs](https://github.com/buluma/diffchecker-rs) - A local text and code comparison tool. (6 days ago)
-- [buluma/sotto](https://github.com/buluma/sotto) - There are many voice transcription/dictation apps, but this one is mine. (6 days ago)
+- [buluma/ansible-role-postgresql_replication](https://github.com/buluma/ansible-role-postgresql_replication) - Ansible role to deploy PostgreSQL replication. (today)
+- [buluma/sotto](https://github.com/buluma/sotto) - There are many voice transcription/dictation apps, but this one is mine. (1 day ago)
+- [buluma/diffchecker-rs](https://github.com/buluma/diffchecker-rs) - A local text and code comparison tool. (1 week ago)
 - [buluma/ansible-role-vector](https://github.com/buluma/ansible-role-vector) - Install and configure Vector for debian systems. (1 week ago)
 - [buluma/ansible-role-ara_api](https://github.com/buluma/ansible-role-ara_api) - Install and configure ARA api on your system. (1 week ago)
-- [buluma/ansible-role-ca](https://github.com/buluma/ansible-role-ca) - Install and configure a certificate authority on your system. (1 week ago)
 
 #### 👨‍💻 Repositories I created recently
 
+- [buluma/ansible-role-wireguard](https://github.com/buluma/ansible-role-wireguard)
+- [buluma/ansible-role-tailscale](https://github.com/buluma/ansible-role-tailscale)
+- [buluma/ansible-role-gitea_act_runner](https://github.com/buluma/ansible-role-gitea_act_runner)
+- [buluma/ansible-role-loki](https://github.com/buluma/ansible-role-loki)
 - [buluma/converge](https://github.com/buluma/converge) - Converge: unified ops dashboard connecting Redmine, Slack, AI and more
-- [buluma/daemonscope](https://github.com/buluma/daemonscope)
-- [buluma/portmon](https://github.com/buluma/portmon) - Port Monitor for macOS
-- [buluma/diffchecker-rs](https://github.com/buluma/diffchecker-rs) - A local text and code comparison tool.
-- [buluma/liquid-glass](https://github.com/buluma/liquid-glass)
 
 #### 🔨 My recent Pull Requests
 
-- [Replace the broken Dependabot auto-merge workflow](https://github.com/buluma/converge/pull/59) on [buluma/converge](https://github.com/buluma/converge) (1 day ago)
-- [Override cross-spawn to 7.1.x to clear the critical audit advisory](https://github.com/buluma/converge/pull/58) on [buluma/converge](https://github.com/buluma/converge) (1 day ago)
+- [Update Ansible role list](https://github.com/buluma/buluma.github.io/pull/12) on [buluma/buluma.github.io](https://github.com/buluma/buluma.github.io) (today)
+- [ANS-96: Replace deprecated internal vars dictionary](https://github.com/buluma/ansible-role-debug/pull/41) on [buluma/ansible-role-debug](https://github.com/buluma/ansible-role-debug) (today)
+- [ANS-94: Pin the deb822 PostgreSQL dependency](https://github.com/buluma/ansible-role-postgresql_replication/pull/31) on [buluma/ansible-role-postgresql_replication](https://github.com/buluma/ansible-role-postgresql_replication) (today)
+- [ANS-94: Migrate test APT source to deb822](https://github.com/buluma/ansible-role-microsoft_repository_keys/pull/38) on [buluma/ansible-role-microsoft_repository_keys](https://github.com/buluma/ansible-role-microsoft_repository_keys) (today)
+- [ANS-94: Migrate test APT source to deb822](https://github.com/buluma/ansible-role-logstash/pull/49) on [buluma/ansible-role-logstash](https://github.com/buluma/ansible-role-logstash) (today)
+- [Refresh Grafana role and restore CI](https://github.com/buluma/ansible-role-grafana/pull/12) on [buluma/ansible-role-grafana](https://github.com/buluma/ansible-role-grafana) (1 day ago)
 
 #### 🔭 Latest releases I've contributed to
 
-- [rmyndharis/OpenWA](https://github.com/rmyndharis/OpenWA) ([v0.34.1](https://github.com/rmyndharis/OpenWA/releases/tag/v0.34.1), 1 day ago) - Free, Open Source, Self-Hosted WhatsApp API Gateway
-- [buluma/sotto](https://github.com/buluma/sotto) ([v0.2.3-nightly.20261127.7cb349a08f84](https://github.com/buluma/sotto/releases/tag/v0.2.3-nightly.20261127.7cb349a08f84), 6 days ago) - There are many voice transcription/dictation apps, but this one is mine.
-- [buluma/diffchecker-rs](https://github.com/buluma/diffchecker-rs) ([v1.0.9](https://github.com/buluma/diffchecker-rs/releases/tag/v1.0.9), 6 days ago) - A local text and code comparison tool.
+- [buluma/ansible-role-tailscale](https://github.com/buluma/ansible-role-tailscale) ([v0.2.0](https://github.com/buluma/ansible-role-tailscale/releases/tag/v0.2.0), 1 day ago) - 
+- [buluma/ansible-role-gitea_act_runner](https://github.com/buluma/ansible-role-gitea_act_runner) ([v0.1.0](https://github.com/buluma/ansible-role-gitea_act_runner/releases/tag/v0.1.0), 1 day ago) - 
+- [buluma/ansible-role-loki](https://github.com/buluma/ansible-role-loki) ([v0.1.0](https://github.com/buluma/ansible-role-loki/releases/tag/v0.1.0), 1 day ago) - 
+- [rmyndharis/OpenWA](https://github.com/rmyndharis/OpenWA) ([v0.35.0](https://github.com/rmyndharis/OpenWA/releases/tag/v0.35.0), 1 day ago) - Free, Open Source, Self-Hosted WhatsApp API Gateway
+- [buluma/diffchecker-rs](https://github.com/buluma/diffchecker-rs) ([v1.0.9](https://github.com/buluma/diffchecker-rs/releases/tag/v1.0.9), 1 week ago) - A local text and code comparison tool.
 - [buluma/ansible-role-postgres](https://github.com/buluma/ansible-role-postgres) ([26.11.1](https://github.com/buluma/ansible-role-postgres/releases/tag/26.11.1), 1 week ago) - Install and configure postgres on your system.
 - [buluma/ansible-collection-roles](https://github.com/buluma/ansible-collection-roles) ([5.1.1](https://github.com/buluma/ansible-collection-roles/releases/tag/5.1.1), 1 week ago) - My collection of roles commonly used
 - [buluma/ansible-role-zabbix_web](https://github.com/buluma/ansible-role-zabbix_web) ([26.11.0](https://github.com/buluma/ansible-role-zabbix_web/releases/tag/26.11.0), 1 week ago) - Install and configure zabbix_web on your system.
 - [buluma/ansible-role-zabbix_server](https://github.com/buluma/ansible-role-zabbix_server) ([26.11.0](https://github.com/buluma/ansible-role-zabbix_server/releases/tag/26.11.0), 1 week ago) - Install and configure zabbix_server on your system.
 - [buluma/ansible-role-zabbix_repository](https://github.com/buluma/ansible-role-zabbix_repository) ([26.11.0](https://github.com/buluma/ansible-role-zabbix_repository/releases/tag/26.11.0), 1 week ago) - Install and configure zabbix_repository on your system.
-- [buluma/ansible-role-zabbix_proxy](https://github.com/buluma/ansible-role-zabbix_proxy) ([26.11.0](https://github.com/buluma/ansible-role-zabbix_proxy/releases/tag/26.11.0), 1 week ago) - Install and configure zabbix-proxy on your system.
-- [buluma/ansible-role-zabbix_agent](https://github.com/buluma/ansible-role-zabbix_agent) ([26.11.0](https://github.com/buluma/ansible-role-zabbix_agent/releases/tag/26.11.0), 1 week ago) - Install and configure zabbix_agent on your system.
 
 #### ⭐ Recent Stars
 
+- [braedonsaunders/codeflow](https://github.com/braedonsaunders/codeflow) - Paste any GitHub URL → interactive architecture map. See how files connect, find what breaks if you change something. No install, no accounts — runs entirely in your browser. (today)
 - [taylorwilsdon/google_workspace_mcp](https://github.com/taylorwilsdon/google_workspace_mcp) - Control Gmail, Google Calendar, Docs, Sheets, Slides, Chat, Forms, Tasks, Search &amp; Drive with AI - Comprehensive Google Workspace MCP Server &amp; CLI Tool (1 week ago)
 - [router-for-me/CLIProxyAPI](https://github.com/router-for-me/CLIProxyAPI) - Wrap Antigravity, ChatGPT Codex, Claude Code, Grok Build, Muse Code, Devin as an OpenAI/Gemini/Claude/Codex compatible API service, allowing you to enjoy the free Gemini Series, GPT Series, Grok Series, Claude model through API (2 weeks ago)
 - [anthropics/claude-plugins-official](https://github.com/anthropics/claude-plugins-official) - Official, Anthropic-managed directory of high quality Claude Code Plugins. (2 weeks ago)
@@ -55,9 +60,8 @@ Welcome to my little world.
 - [router-for-me/Cli-Proxy-API-Management-Center](https://github.com/router-for-me/Cli-Proxy-API-Management-Center) - This is a WebUI interface based on CLI-Proxy-API, designed to simplify configuration modifications and runtime status monitoring. (2 weeks ago)
 - [router-for-me/EasyCLIProxyAPI](https://github.com/router-for-me/EasyCLIProxyAPI) - A desktop GUI for CLIProxyAPI and a tool for automatically configuring popular AI agents. (2 weeks ago)
 - [crynta/terax-ai](https://github.com/crynta/terax-ai) - Lightweight (7MB) terminal-first AI-native development environment (2 weeks ago)
-- [buluma/SL2](https://github.com/buluma/SL2) - Streamline2 Projects (2 weeks ago)
+- [buluma/SL2](https://github.com/buluma/SL2) - Streamline2 Projects (3 weeks ago)
 - [microsoft/TokenEconomizer](https://github.com/microsoft/TokenEconomizer) - Experience-Driven Black-Box Cost Control for Coding Agents (3 weeks ago)
-- [iannuttall/portman](https://github.com/iannuttall/portman) - Every port on your Mac, and what&#39;s actually using it. A macOS menu bar app that names your dev servers by project and framework. (1 month ago)
 
 
 
