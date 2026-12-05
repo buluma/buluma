@@ -22,3 +22,7 @@ I build software for things I do every day, from keeping track of projects to so
 ### Contribution graph
 
 <img alt="GitHub contribution graph" src="https://github.com/buluma/readme-scribe/blob/png/contributions.svg" width="100%"/>
+
+### Trophies
+
+<img alt="GitHub profile trophies" src="https://github.com/buluma/readme-scribe/blob/master/test/trophy.svg" width="100%"/>
