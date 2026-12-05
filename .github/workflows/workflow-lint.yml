@@ -1,0 +1,19 @@
+---
+name: Lint workflows
+on:
+  pull_request:
+    paths:
+      - '.github/workflows/**'
+
+permissions:
+  contents: read
+
+jobs:
+  actionlint:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - name: Check workflows
+        uses: docker://rhysd/actionlint:1.7.12

@@ -1,46 +1,38 @@
-### Just another creative nerd 👋
+## Hi, I'm Buluma 👋
+
+I maintain Ansible roles and collections for infrastructure automation and automated testing.
+
+- [Ansible collection](https://github.com/buluma/ansible-collection-roles)
+- [Role catalog and documentation](https://buluma.github.io/)
+- [Ansible Galaxy](https://galaxy.ansible.com/buluma)
 
 ![GitHub followers](https://img.shields.io/github/followers/buluma)
-![GitHub Org's stars](https://img.shields.io/github/stars/buluma)
-[![GitHub contributors](https://img.shields.io/github/contributors/buluma/badges.svg)](https://GitHub.com/buluma/badges/graphs/contributors/)
-![Website](https://img.shields.io/website?url=https%3A%2F%2Fbuluma.github.io)
+![GitHub stars](https://img.shields.io/github/stars/buluma)
 
-I like nerding-out, specifically around [Ansible](https://github.com/ansible/ansible), automated test and infrastucture.
-
-Always willing to learn new things.
-
-Welcome to my little world.
-<img src="https://github.com/buluma/readme-scribe/blob/master/test/trophy.svg" width="100%"/>
-
-#### 👷 Check out what I'm currently working on
-{{range recentContributions 5}}
-- [{{.Repo.Name}}]({{.Repo.URL}}) - {{.Repo.Description}} ({{humanize .OccurredAt}})
+### 🔭 Latest releases I've contributed to
+{{range recentReleases 10}}
+- [{{.Name}}]({{.URL}}) ([{{.LastRelease.TagName}}]({{.LastRelease.URL}}), {{.LastRelease.PublishedAt.Format "2006-01-02"}}){{ with .Description }} - {{.}}{{ end }}
 {{- end}}
 
-#### 👨‍💻 Repositories I created recently
+### 👷 Recent contributions
+{{range recentContributions 5}}
+- [{{.Repo.Name}}]({{.Repo.URL}}){{ with .Repo.Description }} - {{.}}{{ end }} ({{.OccurredAt.Format "2006-01-02"}})
+{{- end}}
+
+### 👨‍💻 Repositories I created recently
 {{range recentRepos 5}}
 - [{{.Name}}]({{.URL}}){{ with .Description }} - {{.}}{{ end }}
 {{- end}}
 
-#### 🔨 My recent Pull Requests
-{{range recentPullRequests 10}}
-- [{{.Title}}]({{.URL}}) on [{{.Repo.Name}}]({{.Repo.URL}}) ({{humanize .CreatedAt}})
+### 🔨 Recent pull requests
+{{range recentPullRequests 5}}
+- [{{.Title}}]({{.URL}}) on [{{.Repo.Name}}]({{.Repo.URL}}) ({{.CreatedAt.Format "2006-01-02"}})
 {{- end}}
 
-#### 🔭 Latest releases I've contributed to
-{{range recentReleases 10}}
-- [{{.Name}}]({{.URL}}) ([{{.LastRelease.TagName}}]({{.LastRelease.URL}}), {{humanize .LastRelease.PublishedAt}}) - {{.Description}}
+### ⭐ Recent stars
+{{range recentStars 5}}
+- [{{.Repo.Name}}]({{.Repo.URL}}){{ with .Repo.Description }} - {{.}}{{ end }} ({{.StarredAt.Format "2006-01-02"}})
 {{- end}}
 
-#### ⭐ Recent Stars
-{{range recentStars 10}}
-- [{{.Repo.Name}}]({{.Repo.URL}}) - {{.Repo.Description}} ({{humanize .StarredAt}})
-{{- end}}
-
-<!-- ## I Am
-![Metrics](/github-metrics.svg)
-# working version of metric
-<a href="https://metrics.lecoq.io/about/buluma" target="_blank"><img src="/github-metrics.svg" alt="Metrics" width="100%"></a> -->
-
-## Contribution graph
+### Contribution graph
 <img alt="github-contribution-graph" src="https://github.com/buluma/readme-scribe/blob/png/contributions.svg" width="100%"/>
