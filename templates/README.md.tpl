@@ -1,46 +1,28 @@
-### Just another creative nerd 👋
+## Hi, I'm Buluma
 
-![GitHub followers](https://img.shields.io/github/followers/buluma)
-![GitHub Org's stars](https://img.shields.io/github/stars/buluma)
-[![GitHub contributors](https://img.shields.io/github/contributors/buluma/badges.svg)](https://GitHub.com/buluma/badges/graphs/contributors/)
-![Website](https://img.shields.io/website?url=https%3A%2F%2Fbuluma.github.io)
+*DevOps by night, worse DevOps by day.*
 
-I like nerding-out, specifically around [Ansible](https://github.com/ansible/ansible), automated test and infrastucture.
+I build software for things I do every day, from keeping track of projects to sorting media and running services on my own hardware.
 
-Always willing to learn new things.
+### What I build
 
-Welcome to my little world.
-<img src="https://github.com/buluma/readme-scribe/blob/master/test/trophy.svg" width="100%"/>
+- **Projects and teams.** [Gr8r Studio](https://github.com/buluma/task_manager) gives me a workspace for projects, cycles, and an inbox, with a CLI. [Converge](https://github.com/buluma/converge) connects Redmine and Slack and queues updates when I’m offline.
+- **Media and voice.** [Rollcall](https://github.com/buluma/rollcall) groups photos and videos by recurring faces so I can find people again. [Sotto](https://github.com/buluma/sotto), my personal build of MacParakeet, keeps dictation, transcription, and meeting notes local on my Mac.
+- **Developer tools.** [Portmon](https://github.com/buluma/portmon) tells me which project is still running a dev server on my Mac. [Diffchecker](https://github.com/buluma/diffchecker-rs) compares and merges text locally in the browser or on the desktop.
+- **Self-hosted services.** I work on [Odysseus](https://github.com/buluma/odysseus), a self-hosted AI workspace, and maintain a fork of [OpenWA](https://github.com/buluma/OpenWA), a WhatsApp gateway I can run on my own infrastructure.
+- **Infrastructure automation.** I maintain an [Ansible role catalog](https://buluma.github.io/), a [collection](https://github.com/buluma/ansible-collection-roles), and [Molecule images](https://github.com/buluma/docker-molecule-images) for testing roles across Linux distributions.
 
-#### 👷 Check out what I'm currently working on
-{{range recentContributions 5}}
-- [{{.Repo.Name}}]({{.Repo.URL}}) - {{.Repo.Description}} ({{humanize .OccurredAt}})
+{{with recentReleases 5 -}}
+### Recent releases I've contributed to
+{{range .}}
+- [{{.Name}}]({{.URL}}) ([{{.LastRelease.TagName}}]({{.LastRelease.URL}}), {{.LastRelease.PublishedAt.Format "2006-01-02"}}){{ with .Description }} - {{.}}{{ end }}
 {{- end}}
 
-#### 👨‍💻 Repositories I created recently
-{{range recentRepos 5}}
-- [{{.Name}}]({{.URL}}){{ with .Description }} - {{.}}{{ end }}
-{{- end}}
+{{end -}}
+### Contribution graph
 
-#### 🔨 My recent Pull Requests
-{{range recentPullRequests 10}}
-- [{{.Title}}]({{.URL}}) on [{{.Repo.Name}}]({{.Repo.URL}}) ({{humanize .CreatedAt}})
-{{- end}}
+<img alt="GitHub contribution graph" src="https://github.com/buluma/readme-scribe/blob/png/contributions.svg" width="100%"/>
 
-#### 🔭 Latest releases I've contributed to
-{{range recentReleases 10}}
-- [{{.Name}}]({{.URL}}) ([{{.LastRelease.TagName}}]({{.LastRelease.URL}}), {{humanize .LastRelease.PublishedAt}}) - {{.Description}}
-{{- end}}
+### Trophies
 
-#### ⭐ Recent Stars
-{{range recentStars 10}}
-- [{{.Repo.Name}}]({{.Repo.URL}}) - {{.Repo.Description}} ({{humanize .StarredAt}})
-{{- end}}
-
-<!-- ## I Am
-![Metrics](/github-metrics.svg)
-# working version of metric
-<a href="https://metrics.lecoq.io/about/buluma" target="_blank"><img src="/github-metrics.svg" alt="Metrics" width="100%"></a> -->
-
-## Contribution graph
-<img alt="github-contribution-graph" src="https://github.com/buluma/readme-scribe/blob/png/contributions.svg" width="100%"/>
+<img alt="GitHub profile trophies" src="https://github.com/buluma/readme-scribe/blob/master/test/trophy.svg" width="100%"/>
