@@ -14,11 +14,11 @@ I build software for things I do every day, from keeping track of projects to so
 
 ### Recent releases I've contributed to
 
+- [buluma/ansible-role-pgbackrest](https://github.com/buluma/ansible-role-pgbackrest) ([26.12.0](https://github.com/buluma/ansible-role-pgbackrest/releases/tag/26.12.0), 2026-12-10) - Ansible role for PostgreSQL backups and WAL archiving with pgBackRest
+- [buluma/ansible-role-wireguard](https://github.com/buluma/ansible-role-wireguard) ([26.12.0](https://github.com/buluma/ansible-role-wireguard/releases/tag/26.12.0), 2026-12-10)
 - [rmyndharis/OpenWA](https://github.com/rmyndharis/OpenWA) ([v0.36.0](https://github.com/rmyndharis/OpenWA/releases/tag/v0.36.0), 2026-12-07) - Free, Open Source, Self-Hosted WhatsApp API Gateway
 - [buluma/disk-map](https://github.com/buluma/disk-map) ([0.7.0](https://github.com/buluma/disk-map/releases/tag/0.7.0), 2026-12-05) - MacOS Disk Utility
 - [buluma/ansible-role-zabbix_server](https://github.com/buluma/ansible-role-zabbix_server) ([26.12.0](https://github.com/buluma/ansible-role-zabbix_server/releases/tag/26.12.0), 2026-12-05) - Install and configure zabbix_server on your system.
-- [buluma/ansible-role-backup](https://github.com/buluma/ansible-role-backup) ([v26.12.0](https://github.com/buluma/ansible-role-backup/releases/tag/v26.12.0), 2026-12-05) - The purpose of this role is to make backups of your system.
-- [buluma/ansible-role-mysql](https://github.com/buluma/ansible-role-mysql) ([26.12.0](https://github.com/buluma/ansible-role-mysql/releases/tag/26.12.0), 2026-12-04) - Install and configure mysql on your system.
 
 ### Contribution graph
 
