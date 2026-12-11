@@ -14,9 +14,9 @@ I build software for things I do every day, from keeping track of projects to so
 
 ### Recent releases I've contributed to
 
+- [rmyndharis/OpenWA](https://github.com/rmyndharis/OpenWA) ([v0.37.0](https://github.com/rmyndharis/OpenWA/releases/tag/v0.37.0), 2026-12-11) - Free, Open Source, Self-Hosted WhatsApp API Gateway
 - [buluma/ansible-role-pgbackrest](https://github.com/buluma/ansible-role-pgbackrest) ([26.12.0](https://github.com/buluma/ansible-role-pgbackrest/releases/tag/26.12.0), 2026-12-10) - Ansible role for PostgreSQL backups and WAL archiving with pgBackRest
 - [buluma/ansible-role-wireguard](https://github.com/buluma/ansible-role-wireguard) ([26.12.0](https://github.com/buluma/ansible-role-wireguard/releases/tag/26.12.0), 2026-12-10)
-- [rmyndharis/OpenWA](https://github.com/rmyndharis/OpenWA) ([v0.36.0](https://github.com/rmyndharis/OpenWA/releases/tag/v0.36.0), 2026-12-07) - Free, Open Source, Self-Hosted WhatsApp API Gateway
 - [buluma/disk-map](https://github.com/buluma/disk-map) ([0.7.0](https://github.com/buluma/disk-map/releases/tag/0.7.0), 2026-12-05) - MacOS Disk Utility
 - [buluma/ansible-role-zabbix_server](https://github.com/buluma/ansible-role-zabbix_server) ([26.12.0](https://github.com/buluma/ansible-role-zabbix_server/releases/tag/26.12.0), 2026-12-05) - Install and configure zabbix_server on your system.
 
