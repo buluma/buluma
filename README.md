@@ -14,7 +14,7 @@ I build software for things I do every day, from keeping track of projects to so
 
 ### Recent releases I've contributed to
 
-- [rmyndharis/OpenWA](https://github.com/rmyndharis/OpenWA) ([v0.39.1](https://github.com/rmyndharis/OpenWA/releases/tag/v0.39.1), 2026-12-14) - Free, Open Source, Self-Hosted WhatsApp API Gateway
+- [rmyndharis/OpenWA](https://github.com/rmyndharis/OpenWA) ([v0.39.2](https://github.com/rmyndharis/OpenWA/releases/tag/v0.39.2), 2026-12-16) - Free, Open Source, Self-Hosted WhatsApp API Gateway
 - [buluma/ansible-role-pgbackrest](https://github.com/buluma/ansible-role-pgbackrest) ([26.12.0](https://github.com/buluma/ansible-role-pgbackrest/releases/tag/26.12.0), 2026-12-10) - Ansible role for PostgreSQL backups and WAL archiving with pgBackRest
 - [buluma/ansible-role-wireguard](https://github.com/buluma/ansible-role-wireguard) ([26.12.0](https://github.com/buluma/ansible-role-wireguard/releases/tag/26.12.0), 2026-12-10)
 - [buluma/disk-map](https://github.com/buluma/disk-map) ([0.7.0](https://github.com/buluma/disk-map/releases/tag/0.7.0), 2026-12-05) - MacOS Disk Utility
