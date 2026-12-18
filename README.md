@@ -14,11 +14,11 @@ I build software for things I do every day, from keeping track of projects to so
 
 ### Recent releases I've contributed to
 
-- [rmyndharis/OpenWA](https://github.com/rmyndharis/OpenWA) ([v0.39.2](https://github.com/rmyndharis/OpenWA/releases/tag/v0.39.2), 2026-12-16) - Free, Open Source, Self-Hosted WhatsApp API Gateway
-- [buluma/ansible-role-pgbackrest](https://github.com/buluma/ansible-role-pgbackrest) ([26.12.0](https://github.com/buluma/ansible-role-pgbackrest/releases/tag/26.12.0), 2026-12-10) - Ansible role for PostgreSQL backups and WAL archiving with pgBackRest
+- [buluma/diffchecker-rs](https://github.com/buluma/diffchecker-rs) ([v1.0.10](https://github.com/buluma/diffchecker-rs/releases/tag/v1.0.10), 2026-12-18) - A local text and code comparison tool.
+- [rmyndharis/OpenWA](https://github.com/rmyndharis/OpenWA) ([v0.40.0](https://github.com/rmyndharis/OpenWA/releases/tag/v0.40.0), 2026-12-17) - Free, Open Source, Self-Hosted WhatsApp API Gateway
 - [buluma/ansible-role-wireguard](https://github.com/buluma/ansible-role-wireguard) ([26.12.0](https://github.com/buluma/ansible-role-wireguard/releases/tag/26.12.0), 2026-12-10)
+- [buluma/ansible-role-pgbackrest](https://github.com/buluma/ansible-role-pgbackrest) ([26.12.0](https://github.com/buluma/ansible-role-pgbackrest/releases/tag/26.12.0), 2026-12-10) - Ansible role for PostgreSQL backups and WAL archiving with pgBackRest
 - [buluma/disk-map](https://github.com/buluma/disk-map) ([0.7.0](https://github.com/buluma/disk-map/releases/tag/0.7.0), 2026-12-05) - MacOS Disk Utility
-- [buluma/ansible-role-zabbix_server](https://github.com/buluma/ansible-role-zabbix_server) ([26.12.0](https://github.com/buluma/ansible-role-zabbix_server/releases/tag/26.12.0), 2026-12-05) - Install and configure zabbix_server on your system.
 
 ### Contribution graph
 
