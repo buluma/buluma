@@ -14,7 +14,7 @@ I build software for things I do every day, from keeping track of projects to so
 
 ### Recent releases I've contributed to
 
-- [rmyndharis/OpenWA](https://github.com/rmyndharis/OpenWA) ([v0.41.4](https://github.com/rmyndharis/OpenWA/releases/tag/v0.41.4), 2026-12-23) - Free, Open Source, Self-Hosted WhatsApp API Gateway
+- [rmyndharis/OpenWA](https://github.com/rmyndharis/OpenWA) ([v0.41.5](https://github.com/rmyndharis/OpenWA/releases/tag/v0.41.5), 2026-12-23) - Free, Open Source, Self-Hosted WhatsApp API Gateway
 - [buluma/hp-channels](https://github.com/buluma/hp-channels) ([v0.17.5](https://github.com/buluma/hp-channels/releases/tag/v0.17.5), 2026-12-22) - Published HP plugin and tag-translation channels (generated; do not edit)
 - [buluma/ansible-role-python_pip](https://github.com/buluma/ansible-role-python_pip) ([26.12.0](https://github.com/buluma/ansible-role-python_pip/releases/tag/26.12.0), 2026-12-20) - Install pythons pip on your system.
 - [buluma/ansible-role-bareos_repository](https://github.com/buluma/ansible-role-bareos_repository) ([26.12.0](https://github.com/buluma/ansible-role-bareos_repository/releases/tag/26.12.0), 2026-12-20) - Setup the [Bareos](https://www.bareos.com/) repositories.
