@@ -14,11 +14,11 @@ I build software for things I do every day, from keeping track of projects to so
 
 ### Recent releases I've contributed to
 
+- [buluma/disk-map](https://github.com/buluma/disk-map) ([0.7.1](https://github.com/buluma/disk-map/releases/tag/0.7.1), 2026-12-30) - MacOS Disk Utility
+- [buluma/portmon](https://github.com/buluma/portmon) ([v0.3.9](https://github.com/buluma/portmon/releases/tag/v0.3.9), 2026-12-30) - Port Monitor for macOS
+- [rmyndharis/OpenWA](https://github.com/rmyndharis/OpenWA) ([v0.43.0](https://github.com/rmyndharis/OpenWA/releases/tag/v0.43.0), 2026-12-29) - Free, Open Source, Self-Hosted WhatsApp API Gateway
 - [buluma/sotto](https://github.com/buluma/sotto) ([v0.3.0](https://github.com/buluma/sotto/releases/tag/v0.3.0), 2026-12-29) - There are many voice transcription/dictation apps, but this one is mine.
-- [rmyndharis/OpenWA](https://github.com/rmyndharis/OpenWA) ([v0.42.1](https://github.com/rmyndharis/OpenWA/releases/tag/v0.42.1), 2026-12-28) - Free, Open Source, Self-Hosted WhatsApp API Gateway
 - [buluma/hp-channels](https://github.com/buluma/hp-channels) ([v0.17.5](https://github.com/buluma/hp-channels/releases/tag/v0.17.5), 2026-12-22) - Published HP plugin and tag-translation channels (generated; do not edit)
-- [buluma/ansible-role-python_pip](https://github.com/buluma/ansible-role-python_pip) ([26.12.0](https://github.com/buluma/ansible-role-python_pip/releases/tag/26.12.0), 2026-12-20) - Install pythons pip on your system.
-- [buluma/ansible-role-bareos_repository](https://github.com/buluma/ansible-role-bareos_repository) ([26.12.0](https://github.com/buluma/ansible-role-bareos_repository/releases/tag/26.12.0), 2026-12-20) - Setup the [Bareos](https://www.bareos.com/) repositories.
 
 ### Contribution graph
 
