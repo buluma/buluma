@@ -14,10 +14,10 @@ I build software for things I do every day, from keeping track of projects to so
 
 ### Recent releases I've contributed to
 
+- [buluma/sotto](https://github.com/buluma/sotto) ([v0.4.0-nightly.20270101.587308996510](https://github.com/buluma/sotto/releases/tag/v0.4.0-nightly.20270101.587308996510), 2027-01-01) - There are many voice transcription/dictation apps, but this one is mine.
 - [rmyndharis/OpenWA](https://github.com/rmyndharis/OpenWA) ([v0.43.1](https://github.com/rmyndharis/OpenWA/releases/tag/v0.43.1), 2026-12-30) - Free, Open Source, Self-Hosted WhatsApp API Gateway
 - [buluma/disk-map](https://github.com/buluma/disk-map) ([0.7.1](https://github.com/buluma/disk-map/releases/tag/0.7.1), 2026-12-30) - MacOS Disk Utility
 - [buluma/portmon](https://github.com/buluma/portmon) ([v0.3.9](https://github.com/buluma/portmon/releases/tag/v0.3.9), 2026-12-30) - Port Monitor for macOS
-- [buluma/sotto](https://github.com/buluma/sotto) ([v0.3.0](https://github.com/buluma/sotto/releases/tag/v0.3.0), 2026-12-29) - There are many voice transcription/dictation apps, but this one is mine.
 - [buluma/hp-channels](https://github.com/buluma/hp-channels) ([v0.17.5](https://github.com/buluma/hp-channels/releases/tag/v0.17.5), 2026-12-22) - Published HP plugin and tag-translation channels (generated; do not edit)
 
 ### Contribution graph
